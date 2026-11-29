@@ -20,7 +20,7 @@ export type NoteMessage = 'NoteOn' | 'NoteOff'
 export type CycleDirection = 'Up' | 'Down'
 export type BankType = 'Default' | 'PersistentButtons'
 
-/** How the device screen is laid out while a Bank is selected — 'Grid' (default) or the large-type 'Live' view. */
+/** How the device screen is laid out while a Bank is selected — 'Grid' (default; the "Button layout") or the large-type 'Live' view (the "Patch layout"). The stored values keep their original names. */
 export type ScreenLayout = 'Grid' | 'Live'
 
 export type ActionType =

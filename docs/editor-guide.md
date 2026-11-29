@@ -145,9 +145,11 @@ Deleting works the same, with one extra step. If any button's Set patch / bank /
 
 Play mode also shows the **button-name overlay**: pressing a button that sends MIDI shows its name over the screen for half a second (a Momentary button's name stays while it is held; a Latched button reads "Name ON" or "Name OFF").
 
-### Large-type "Live" screen
+### Large-type "Patch layout" screen
 
-Select a Bank and set its **Screen layout** to **Live** to give the unit a big, readable performance screen while that bank is selected: the Bank and Patch in a large font (plus the Page, when the patch has more than one), with the navigation buttons and MIDI channel along the bottom and no button grid. The default, **Grid**, is the screen you already know. Play mode shows the difference straight away.
+Select a Bank and set its **Screen layout** to **Patch layout** to give the unit a big, readable performance screen while that bank is selected: the Bank and Patch in a large font (plus the Page, when the patch has more than one), with the navigation buttons and MIDI channel along the bottom and no button grid. The default, **Button layout**, is the screen you already know, where each button is shown. Play mode shows the difference straight away.
+
+(In the saved `.json` file these are stored as `"screenLayout": "Live"` for the Patch layout and `"Grid"` (or no key) for the Button layout, so existing configs keep working.)
 
 ## Getting your config onto the unit
 

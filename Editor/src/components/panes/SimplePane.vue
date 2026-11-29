@@ -116,8 +116,10 @@ function onColour(event: Event) {
   })
 }
 
-// 'Grid' is the default, so it's stored as the key being absent — existing
-// files stay unchanged until a bank opts in to the Live layout.
+// The Button layout (stored as 'Grid') is the default, so it's stored as the
+// key being absent — existing files stay unchanged until a bank opts in to the
+// Patch layout (stored as 'Live'). The stored values keep their original names
+// so existing configs keep working; only the labels people see were renamed.
 function onScreenLayout(event: Event) {
   const value = (event.target as HTMLSelectElement).value
   store.mutate(() => {
@@ -198,8 +200,8 @@ function onName(event: Event) {
             :value="bank?.screenLayout ?? 'Grid'"
             @change="onScreenLayout"
           >
-            <option value="Grid">Grid: button grid</option>
-            <option value="Live">Live: large Bank, Patch and Page</option>
+            <option value="Grid">Button layout: shows each button</option>
+            <option value="Live">Patch layout: large Bank, Patch and Page</option>
           </select>
         </span>
       </div>

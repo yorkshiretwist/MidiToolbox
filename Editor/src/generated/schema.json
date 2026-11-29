@@ -341,7 +341,7 @@
                                     }
                                 },
                                 "screenLayout": {
-                                    "$comment": "How the device screen is laid out while this bank is selected. 'Grid' (the default) shows the header, the navigation row and the on-screen button grid. 'Live' is a large, readable performance view: the Bank, Patch and Page (Page only when the patch has more than one) in a big font, with the navigation buttons and MIDI channel along the bottom and no button grid. In either layout, pressing a button that sends MIDI shows its name briefly as an overlay.",
+                                    "$comment": "How the device screen is laid out while this bank is selected. 'Grid' (the default, called the Button layout in the Editor) shows the header, the navigation row and the on-screen button grid. 'Live' (called the Patch layout in the Editor) is a large, readable performance view: the Bank, Patch and Page (Page only when the patch has more than one) in a big font, with the navigation buttons and MIDI channel along the bottom and no button grid. In either layout, pressing a button that sends MIDI shows its name briefly as an overlay.",
                                     "type": "string",
                                     "enum": [
                                         "Grid",

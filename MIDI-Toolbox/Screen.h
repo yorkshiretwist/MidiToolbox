@@ -772,7 +772,8 @@ static void screenSyncButtonLeds() {
 }
 
 // ----------------------------------------------------------------------------
-// Live layout (ModeBank "screenLayout": "Live") and the button-name overlay
+// Live layout (the "Patch layout" to users; ModeBank "screenLayout": "Live")
+// and the button-name overlay. The default Grid layout is the "Button layout".
 //
 // A large-type performance view for reading the screen from a distance. Instead
 // of the SubHeader, the button grid and the parameter row at the top, it shows:

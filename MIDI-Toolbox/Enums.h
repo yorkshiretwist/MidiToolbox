@@ -174,11 +174,15 @@ std::string_view getBankTypeString(BankType bankType) {
 // ============================================================================
 // ScreenLayout - how the device screen is laid out while a ModeBank is
 // selected (the ModeBank's "screenLayout" JSON key):
-//   Grid - the ordinary layout: header, SubHeader, parameter row and the
-//          on-screen button grid.
-//   Live - the large-type performance view: Bank / Patch / Page in a big font
-//          with the navigation buttons and MIDI channel along the bottom, and
-//          no button grid.
+//   Grid - the ordinary layout (called the "Button layout" in the Editor and
+//          docs): header, SubHeader, parameter row and the on-screen button
+//          grid.
+//   Live - the large-type performance view (called the "Patch layout" in the
+//          Editor and docs): Bank / Patch / Page in a big font with the
+//          navigation buttons and MIDI channel along the bottom, and no button
+//          grid.
+// The JSON values stay "Grid" / "Live" so existing configs keep working; only
+// the user-facing names changed.
 // Prefixed enumerators for the same reason as BankType above.
 enum ScreenLayout {
   ScreenLayoutGrid,

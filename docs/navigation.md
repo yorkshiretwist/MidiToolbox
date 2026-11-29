@@ -69,9 +69,10 @@ Details worth knowing:
 - A button that sends MIDI shows its name over the screen for at least half a second (a Momentary
   button's name stays while it is held; a Latched or Exclusive button reads `Name ON` / `Name OFF`).
   Buttons that only navigate show nothing, and it is hidden while a change is pending.
-- A Bank can use the large-type **Live** layout (`screenLayout`): Bank and Patch in big letters (and
-  the Page, if the patch has more than one), the navigation row along the bottom, no button grid. The
-  default is **Grid**. The live bank decides the layout. The big fonts need the matching sizes
+- A Bank can use the large-type **Patch layout** (`screenLayout: "Live"` in the file): Bank and Patch
+  in big letters (and the Page, if the patch has more than one), the navigation row along the bottom,
+  no button grid. The default is the **Button layout** (`"Grid"`), which shows each button. The live
+  bank decides the layout. The big fonts need the matching sizes
   enabled in `lv_conf.h`, otherwise the nearest size is used.
 
 ## Pages

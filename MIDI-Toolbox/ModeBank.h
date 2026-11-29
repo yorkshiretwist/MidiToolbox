@@ -78,8 +78,9 @@ class ModeBank {
     BankType bankType = BankType::BankTypeDefault;
 
     // how the screen is laid out while this ModeBank is selected - see the
-    // ScreenLayout enum in Enums.h. Grid (the default) is the ordinary
-    // button-grid screen; Live is the large-type performance view.
+    // ScreenLayout enum in Enums.h. Grid (the default; "Button layout" to
+    // users) is the ordinary button-grid screen; Live ("Patch layout" to
+    // users) is the large-type performance view.
     ScreenLayout screenLayout = ScreenLayout::ScreenLayoutGrid;
 
     // the system parameters cyclable by button 10, if null use the parameters property on the Mode
